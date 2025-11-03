@@ -1,0 +1,75 @@
+
+#background {
+    background-color: #1e1e1e;
+}
+#gray {
+    background-color: rgb(138, 138, 138);
+}
+#center {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+    text-align: center
+}
+#white {
+    color: white;
+}
+.orange {
+    background-color: rgb(215, 140, 2);
+    border-radius: 10px;
+    padding: 1px;
+}
+p {
+    color: white;
+}
+.titles {
+    display: flex; 
+    justify-content: center;
+    align-items: start;
+    margin-top: 10px;
+}
+.largeTitle {
+    background-color: rgb(138, 138, 138);
+    margin-left: 25.5%;
+    width: 50%;
+    padding: 0;
+}
+
+.box {
+    display: flex;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+}
+.flex-container {
+    display: flex;
+    background-color: #1e1e1e;
+    
+}
+.workout-card {
+    background-color: #eef0f2; 
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    margin: 3px;
+    width: 200px; 
+}
+
+.exercise-img, .exercise-video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.exercise-name {
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.difficulty .star {
+    color: #ccc; 
+    font-size: 18px;
+}
+
+.difficulty .star.filled {
+    color: gold; 
+}
+
